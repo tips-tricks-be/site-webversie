@@ -1,19 +1,1893 @@
-<!DOCTYPE html><html lang="nl"><head><meta charset="UTF-8"><meta name="description" content="tips-tricks.be voor gratis Nederlandse, 3ds max ,photoshop, windows 11, AI, lessen"><meta name="viewport" content="width=device-width"><link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="shortcut icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><title>Tips-Tricks| ai, photoshop, 3ds max, windows11, Gratis Lessen</title><script>
-  const theme = (() => {
-    if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
-      return localStorage.getItem('theme');
-    }
-    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      return 'dark';
-    }
-    return 'light';
-  })();
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="tips-tricks.be voor gratis Nederlandse, 3ds max ,photoshop, windows 11, AI, lessen"
+    />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>Tips-Tricks| ai, photoshop, 3ds max, windows11, Gratis Lessen</title>
+    <script>
+      const theme = (() => {
+        if (
+          typeof localStorage !== "undefined" &&
+          localStorage.getItem("theme")
+        ) {
+          return localStorage.getItem("theme");
+        }
+        if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          return "dark";
+        }
+        return "light";
+      })();
 
-  if (theme === 'dark') {
-    document.documentElement.classList.add('dark');
-  } else {
-    document.documentElement.classList.remove('dark');
-  }
-  window.localStorage.setItem('theme', theme);
-</script><link rel="stylesheet" href="/site-webversie/_astro/Layout.K0ndInsN.css"><style>.dark .light-icon[data-astro-cid-l6lhmie6]{display:none}.dark .dark-icon[data-astro-cid-l6lhmie6]{display:inline}
-</style></head><body class="bg-zinc-50 text-gray-900 dark:bg-[#141414] dark:text-white font-sans antialiased selection:bg-red-600 selection:text-white transition-colors duration-300"><nav class="fixed top-0 z-50 w-full bg-linear-to-b from-white/90 to-transparent dark:from-black/80 px-6 py-4 flex items-center justify-between lg:px-16 transition-colors duration-300 backdrop-blur-xs"><div class="flex items-center space-x-8"><a href="#" class="text-red-600 font-black text-2xl tracking-tighter uppercase md:text-3xl hover:scale-102 transition transform block">Tips<span class="text-gray-900 dark:text-white font-light">-Tricks</span></a><ul class="hidden md:flex space-x-6 text-sm text-gray-600 dark:text-gray-300 font-medium"><li><a href="#" class="cursor-pointer text-red-600 dark:text-white hover:text-red-500 transition">Home</a></li><li><a href="#photoshop" class="cursor-pointer hover:text-red-500 transition">Photoshop</a></li><li><a href="#3dsmax" class="cursor-pointer hover:text-red-500 transition">3ds Max</a></li><li><a href="#windows11" class="cursor-pointer hover:text-red-500 transition">Windows 11</a></li><li><a href="#ai" class="cursor-pointer hover:text-red-500 transition">AI</a></li></ul></div><div class="flex items-center"><button id="themeToggle" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-gray-200 hover:scale-105 transition-transform" data-astro-cid-l6lhmie6><span class="light-icon" data-astro-cid-l6lhmie6>🌙 Dark</span><span class="dark-icon hidden" data-astro-cid-l6lhmie6>☀️ Light</span></button><script type="module">document.getElementById(`themeToggle`)?.addEventListener(`click`,()=>{let e=document.documentElement;e.classList.toggle(`dark`);let t=e.classList.contains(`dark`);localStorage.setItem(`theme`,t?`dark`:`light`)});</script></div></nav><header class="relative h-[56.25vw] min-h-100 max-h-200 w-full overflow-hidden flex items-center"><div class="absolute inset-0 bg-linear-to-t from-zinc-50 via-transparent to-white/50 dark:from-[#141414] dark:to-black/50 z-10"></div><div class="absolute inset-0 bg-linear-to-r from-zinc-50/90 via-zinc-50/20 to-transparent dark:from-[#141414]/90 dark:via-[#141414]/20 z-10"></div><div class="absolute inset-0 z-0" id="hero-slider"><img src="/actergrond.jpg" alt="Banner image 1" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100"><img src="/ai-voor-video.jpg" alt="Banner image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/badkamer.png" alt="Banner image 3" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/internet-versnellen.jpg" alt="Banner image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/keuken.jpg" alt="Banner image 5" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/spotjes.jpg" alt="Banner image 6" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/nicht.jpg" alt="Banner image 7" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/padestoel.jpg" alt="Banner image 8" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/photoshop.png" alt="Banner image 9" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/photoshop01.jpg" alt="Banner image 10" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"><img src="/samsung-batterij-gaat-sneller-leeg.png" alt="Banner image 11" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"></div><div class="relative z-20 px-6 md:pl-16 max-w-xl lg:max-w-2xl space-y-4 pt-12 mb-16 md:mb-0 flex flex-col items-center text-center md:items-start md:text-left"><span class="bg-red-600 text-white text-xs font-bold px-2 py-0.5 rounded tracking-widest uppercase">TRENDING IN AI</span><h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight drop-shadow-md text-gray-900 dark:text-white"><span class="text-red-600"> GRATIS</span> Lessen voor, AI, Photoshop, 3ds Max & Windows 11</h1><h2 class="text-sm md:text-base text-gray-700 dark:text-gray-300 drop-shadow-sm line-clamp-3">Hier krijg je de nieuwste tips en tricks voor AI, Photoshop, 3ds Max en Windows 11. Van handige lessen tot diepgaande uitleg over de nieuwste functies. Blijf op de hoogte en verbeter je vaardigheden! gratis lessen.</h2><div class="flex flex-col md:flex-row space-y-3 md:space-y-0 md:space-x-3 pt-2 pb-4 w-full max-w-md"><a href="/about" class="w-full md:flex-1 bg-gray-300/60 dark:bg-gray-500/60 text-gray-900 dark:text-white font-bold py-1.5 px-4 text-sm rounded flex items-center justify-center space-x-2 hover:bg-gray-400/40 dark:hover:bg-gray-500/40 transition backdrop-blur-md no-underline"><span>ℹ️ Meer Info over lessen</span></a><a href="/suggesties" class="w-full md:flex-1 bg-red-600 text-white font-bold py-1.5 px-4 text-sm rounded flex items-center justify-center space-x-2 hover:bg-red-700 transition no-underline"><span>Suggesties 👍</span></a></div></div></header><main class="relative z-30 -mt-12 md:-mt-20 lg:-mt-32 pb-24 px-6 md:px-16 space-y-12 transition-colors duration-300"><section id="ai" class="space-y-2 scroll-mt-24"><h2 class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group">Artificial Intelligence<span class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1">Explore All &gt;</span></h2><div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth"><a href="/video/1" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/_NgOujRLIIg/hqdefault.jpg" alt="AI van foto tot ai video, gratis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">14:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">AI van foto tot ai video, gratis</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>12K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="AI van foto tot ai video, gratis" data-video-faq="De beschrijving van promts en het aanmaken van video klips van 5seconden, en dan samenvoegen tot een hele video van 1 min of langer">FAQ</button></div></a><a href="/video/2" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/JTh6f-0Esto/hqdefault.jpg" alt="GEEN tutorial dit is een ai generatie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">22:05</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">GEEN tutorial dit is een ai generatie</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>45K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="GEEN tutorial dit is een ai generatie" data-video-faq="Dit was mijn vorige intro van mijn website.">FAQ</button></div></a><a href="/video/3" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/QlzZokiwohw/hqdefault.jpg" alt="Ook ai gegenereerd ook GEEN tutorial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">18:12</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Ook ai gegenereerd ook GEEN tutorial</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>8.9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Ook ai gegenereerd ook GEEN tutorial" data-video-faq="Dit is mijn dochter waar ik in comfyui een muziek video heb gemaakt.">FAQ</button></div></a><a href="/video/4" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/QN8suCDazXQ/hqdefault.jpg" alt="AI voor beginners" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">18:12</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">AI voor beginners</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>8.9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="AI voor beginners" data-video-faq="Ai gegenereerd via promthero in chatgpt.">FAQ</button></div></a><a href="/video/5" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/CCkKRoCJ0T8/hqdefault.jpg" alt="Binnenkort nieuwe video's" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">18:12</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Binnenkort nieuwe video&#39;s</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>8.9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Binnenkort nieuwe video's" data-video-faq="Hier komt de nieuwe content van ai tutorials of lessen'.">FAQ</button></div></a><a href="/video/6" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/CCkKRoCJ0T8/hqdefault.jpg" alt="Binnenkort nieuwe video's" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">18:12</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Binnenkort nieuwe video&#39;s</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>8.9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Binnenkort nieuwe video's" data-video-faq="Hier komt de nieuwe content van ai tutorials of lessen'.">FAQ</button></div></a></div><div class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 opacity-60"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path></svg><span class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40">Swipe</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 text-red-600 opacity-60 animate-pulse"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path></svg></div></section><section id="photoshop" class="space-y-2 scroll-mt-24"><h2 class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group">Photoshop<span class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1">Explore All &gt;</span></h2><div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth"><a href="/video/7" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/NqP5KoFgAFA/hqdefault.jpg" alt="Photoshop Glas effect poster design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">08:45</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Photoshop Glas effect poster design</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>23K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Photoshop Glas effect poster design" data-video-faq="Ik vind het persoonlijk een mooi poster ontwerp, we gaan werken met blur lijn ontwerpen, De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden">FAQ</button></div></a><a href="/video/8" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/kiR8KbrOiHk/hqdefault.jpg" alt="Kleutoon verzadiging, volledige uitleg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">15:30</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Kleutoon verzadiging, volledige uitleg</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>10K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Kleutoon verzadiging, volledige uitleg" data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden">FAQ</button></div></a><a href="/video/9" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/_TlzZnz6SuQ/hqdefault.jpg" alt="Gevorderde Lessen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">15:30</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Gevorderde Lessen</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>14K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Gevorderde Lessen" data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden">FAQ</button></div></a><a href="/video/10" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/dWUyvIB3DgM/hqdefault.jpg" alt="Miniatuur Ontwerp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">15:30</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Miniatuur Ontwerp</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>4K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Miniatuur Ontwerp" data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden">FAQ</button></div></a><a href="/video/11" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/BXg9l_Bl61U/hqdefault.jpg" alt="Vis in Appelsien" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">15:30</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Vis in Appelsien</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Vis in Appelsien" data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden">FAQ</button></div></a><a href="/video/12" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/EcRV-P187CQ/hqdefault.jpg" alt="Mooi Poster design met mooie text" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">15:30</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Mooi Poster design met mooie text</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>11K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Mooi Poster design met mooie text" data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, en zijn te vinden via het youtube link">FAQ</button></div></a></div><div class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 opacity-60"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path></svg><span class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40">Swipe</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 text-red-600 opacity-60 animate-pulse"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path></svg></div></section><section id="3dsmax" class="space-y-2 scroll-mt-24"><h2 class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group">3ds Max<span class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1">Explore All &gt;</span></h2><div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth"><a href="/video/13" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/IifAhH5bsp4/hqdefault.jpg" alt="3ds Max Architecturale Moduleren" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">29:15</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">3ds Max Architecturale Moduleren</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>5.6K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="3ds Max Architecturale Moduleren" data-video-faq="De gebruikte  bestanden zitten in het zip-pakket bij de youtube video">FAQ</button></div></a><a href="/video/14" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/ITwyGTegfeo/hqdefault.jpg" alt="3ds Max zeer mooie badkamer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">29:15</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">3ds Max zeer mooie badkamer</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>5K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="3ds Max zeer mooie badkamer" data-video-faq="De gebruikte bestanden vind je via de youtube video op de youtube page">FAQ</button></div></a><a href="/video/15" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/2x31vJA5-_4/hqdefault.jpg" alt="keuken moduleren in verschillende kleuren" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">29:15</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">keuken moduleren in verschillende kleuren</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>16K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="keuken moduleren in verschillende kleuren" data-video-faq="De gebruikte bestanden zitten op de youtube page">FAQ</button></div></a><a href="/video/16" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/UTqEPWd--HA/hqdefault.jpg" alt="3ds Max IKEA spotjes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">29:15</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">3ds Max IKEA spotjes</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>50K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="3ds Max IKEA spotjes" data-video-faq="Volledig van A tot Z uitleg construeren van spotjes.">FAQ</button></div></a><a href="/video/17" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/pD5jkUV4XCc/hqdefault.jpg" alt="3ds kastjes ontwerpen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">29:15</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">3ds kastjes ontwerpen</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="3ds kastjes ontwerpen" data-video-faq="Zeer uitgebreide lessen">FAQ</button></div></a><a href="/video/18" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/kPWKZ9xc5cs/hqdefault.jpg" alt="Multimap toepassen op Objecten" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">29:15</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Multimap toepassen op Objecten</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>2K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Multimap toepassen op Objecten" data-video-faq="Top Resultaat met deze oplossing in 3ds max.">FAQ</button></div></a></div><div class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 opacity-60"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path></svg><span class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40">Swipe</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 text-red-600 opacity-60 animate-pulse"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path></svg></div></section><section id="windows11" class="space-y-2 scroll-mt-24"><h2 class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group">Windows 11<span class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1">Explore All &gt;</span></h2><div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth"><a href="/video/19" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/7K5eAOC5JoY/hqdefault.jpg" alt="Kinder Account zonder Micrsoft" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">11:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Kinder Account zonder Micrsoft</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>92K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Kinder Account zonder Micrsoft" data-video-faq="Je kunt een account aanmaken zonder een Microsoft-account!">FAQ</button></div></a><a href="/video/20" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/ncUXVcK-enA/hqdefault.jpg" alt="gratis office van Micrsoft" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">11:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">gratis office van Micrsoft</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>42K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="gratis office van Micrsoft" data-video-faq="Niet meer betalen voor office, gratis download!">FAQ</button></div></a><a href="/video/21" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/yBk9tpMdUic/hqdefault.jpg" alt="Popups verwijderen van pc" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">11:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Popups verwijderen van pc</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>9K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Popups verwijderen van pc" data-video-faq="in de instellingen van windows popups verwijderen op een invoudige manier!">FAQ</button></div></a><a href="/video/22" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/-guvBvftLTI/hqdefault.jpg" alt="Internet versnellen in windows 11" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">11:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Internet versnellen in windows 11</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>2K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Internet versnellen in windows 11" data-video-faq="in de instellingen van windows internet versnellen!">FAQ</button></div></a><a href="/video/23" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/UXBn80IEvpw/hqdefault.jpg" alt="Alle software updaten in een keer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">11:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Alle software updaten in een keer</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>22K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Alle software updaten in een keer" data-video-faq="via terminal de software updaten!">FAQ</button></div></a><a href="/video/24" class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"><div class="relative aspect-video w-full bg-black overflow-hidden"><img src="https://img.youtube.com/vi/nAocGtFA6cs/hqdefault.jpg" alt="Achtergrond Apps Uitschakelen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"><div class="p-3 bg-white/20 rounded-full backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z" clip-rule="evenodd"></path></svg></div></div><span class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider">11:20</span></div><div class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"><div><h3 class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition">Achtergrond Apps Uitschakelen</h3><div class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"><span class="text-green-500">New</span><span>55K views</span></div></div><button type="button" class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50" data-video-title="Achtergrond Apps Uitschakelen" data-video-faq="via instellingen van windows 11 achtergrond apps uitschakelen voor een snellere computer!">FAQ</button></div></a></div><div class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 opacity-60"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path></svg><span class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40">Swipe</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 text-red-600 opacity-60 animate-pulse"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path></svg></div></section><div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50"><a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="group flex flex-col items-center justify-center gap-2 text-gray-500 dark:text-gray-400 hover:text-red-500 transition-colors duration-300"><div class="p-3 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-full group-hover:border-red-600/50 group-hover:bg-zinc-100 dark:group-hover:bg-zinc-800 transition-all duration-300 group-hover:-translate-y-1 shadow-lg"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"></path></svg></div><span class="text-xs font-bold tracking-widest uppercase opacity-60 group-hover:opacity-100 transition-opacity">Naar Boven</span></a></div><footer class="w-full py-6 mt-12 border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-950/20 text-center"><p class="text-xs text-zinc-500 tracking-wide">&copy; 2026 Copyright by <a href="https://tips-tricks.be" class="hover:text-red-500 transition-colors duration-200">tips-tricks.be</a>. Alle rechten voorbehouden.</p></footer></main><div id="faq-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"><div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-gray-900 dark:text-white rounded-xl max-w-md w-full p-6 shadow-2xl transform scale-95 transition-transform duration-300" id="modal-box"><div class="flex items-start justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3"><h3 class="text-lg font-bold text-red-500" id="modal-title">FAQ</h3><button type="button" id="close-modal" class="text-zinc-400 hover:text-gray-600 dark:hover:text-white transition text-xl font-bold">&times;</button></div><div class="mt-4"><p class="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed whitespace-pre-line" id="modal-body">Hier komt de tekst...</p></div><div class="mt-6 flex justify-end"><button type="button" id="close-modal-btn" class="bg-red-600 hover:bg-red-700 text-white text-xs font-bold py-2 px-4 rounded transition-colors">Sluiten</button></div></div></div></body></html><script type="module">document.addEventListener(`DOMContentLoaded`,()=>{let e=document.getElementById(`hero-slider`);if(e){let t=e.querySelectorAll(`img`),n=0;function r(){t.length<=1||(t[n].classList.remove(`opacity-100`),t[n].classList.add(`opacity-0`),n=(n+1)%t.length,t[n].classList.remove(`opacity-0`),t[n].classList.add(`opacity-100`))}setInterval(r,5e3)}let t=document.getElementById(`faq-modal`),n=document.getElementById(`modal-box`),r=document.getElementById(`modal-title`),i=document.getElementById(`modal-body`),a=document.querySelectorAll(`#close-modal, #close-modal-btn`);document.querySelectorAll(`.faq-button`).forEach(e=>{e.addEventListener(`click`,a=>{a.preventDefault(),a.stopPropagation();let o=e.getAttribute(`data-video-title`),s=e.getAttribute(`data-video-faq`),c=r,l=i;c&&l&&t&&n&&(c.innerText=`FAQ: ${o}`,l.innerText=s||`Voor deze video zijn geen extra projectbestanden vereist.`,t.classList.remove(`opacity-0`,`pointer-events-none`),n.classList.remove(`scale-95`),n.classList.add(`scale-100`))})}),a.forEach(e=>{e.addEventListener(`click`,()=>{t&&n&&(t.classList.add(`opacity-0`,`pointer-events-none`),n.classList.remove(`scale-100`),n.classList.add(`scale-95`))})}),t&&t.addEventListener(`click`,e=>{e.target===t&&n&&(t.classList.add(`opacity-0`,`pointer-events-none`),n.classList.remove(`scale-100`),n.classList.add(`scale-95`))})});</script>
+      if (theme === "dark") {
+        document.documentElement.classList.add("dark");
+      } else {
+        document.documentElement.classList.remove("dark");
+      }
+      window.localStorage.setItem("theme", theme);
+    </script>
+    <link rel="stylesheet" href="/site-webversie/_astro/Layout.K0ndInsN.css" />
+    <style>
+      .dark .light-icon[data-astro-cid-l6lhmie6] {
+        display: none;
+      }
+      .dark .dark-icon[data-astro-cid-l6lhmie6] {
+        display: inline;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-zinc-50 text-gray-900 dark:bg-[#141414] dark:text-white font-sans antialiased selection:bg-red-600 selection:text-white transition-colors duration-300"
+  >
+    <nav
+      class="fixed top-0 z-50 w-full bg-linear-to-b from-white/90 to-transparent dark:from-black/80 px-6 py-4 flex items-center justify-between lg:px-16 transition-colors duration-300 backdrop-blur-xs"
+    >
+      <div class="flex items-center space-x-8">
+        <a
+          href="#"
+          class="text-red-600 font-black text-2xl tracking-tighter uppercase md:text-3xl hover:scale-102 transition transform block"
+          >Tips<span class="text-gray-900 dark:text-white font-light"
+            >-Tricks</span
+          ></a
+        >
+        <ul
+          class="hidden md:flex space-x-6 text-sm text-gray-600 dark:text-gray-300 font-medium"
+        >
+          <li>
+            <a
+              href="#"
+              class="cursor-pointer text-red-600 dark:text-white hover:text-red-500 transition"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#photoshop"
+              class="cursor-pointer hover:text-red-500 transition"
+              >Photoshop</a
+            >
+          </li>
+          <li>
+            <a
+              href="#3dsmax"
+              class="cursor-pointer hover:text-red-500 transition"
+              >3ds Max</a
+            >
+          </li>
+          <li>
+            <a
+              href="#windows11"
+              class="cursor-pointer hover:text-red-500 transition"
+              >Windows 11</a
+            >
+          </li>
+          <li>
+            <a href="#ai" class="cursor-pointer hover:text-red-500 transition"
+              >AI</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="flex items-center">
+        <button
+          id="themeToggle"
+          class="p-2 rounded-lg bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-gray-200 hover:scale-105 transition-transform"
+          data-astro-cid-l6lhmie6
+        >
+          <span class="light-icon" data-astro-cid-l6lhmie6>🌙 Dark</span
+          ><span class="dark-icon hidden" data-astro-cid-l6lhmie6
+            >☀️ Light</span
+          >
+        </button>
+        <script type="module">
+          document
+            .getElementById(`themeToggle`)
+            ?.addEventListener(`click`, () => {
+              let e = document.documentElement;
+              e.classList.toggle(`dark`);
+              let t = e.classList.contains(`dark`);
+              localStorage.setItem(`theme`, t ? `dark` : `light`);
+            });
+        </script>
+      </div>
+    </nav>
+    <header
+      class="relative h-[56.25vw] min-h-100 max-h-200 w-full overflow-hidden flex items-center"
+    >
+      <div
+        class="absolute inset-0 bg-linear-to-t from-zinc-50 via-transparent to-white/50 dark:from-[#141414] dark:to-black/50 z-10"
+      ></div>
+      <div
+        class="absolute inset-0 bg-linear-to-r from-zinc-50/90 via-zinc-50/20 to-transparent dark:from-[#141414]/90 dark:via-[#141414]/20 z-10"
+      ></div>
+      <div class="absolute inset-0 z-0" id="hero-slider">
+        <img
+          src="/actergrond.jpg"
+          alt="Banner image 1"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100"
+        /><img
+          src="/ai-voor-video.jpg"
+          alt="Banner image 2"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/badkamer.png"
+          alt="Banner image 3"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/internet-versnellen.jpg"
+          alt="Banner image 4"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/keuken.jpg"
+          alt="Banner image 5"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/spotjes.jpg"
+          alt="Banner image 6"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/nicht.jpg"
+          alt="Banner image 7"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/padestoel.jpg"
+          alt="Banner image 8"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/photoshop.png"
+          alt="Banner image 9"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/photoshop01.jpg"
+          alt="Banner image 10"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        /><img
+          src="/samsung-batterij-gaat-sneller-leeg.png"
+          alt="Banner image 11"
+          class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0"
+        />
+      </div>
+      <div
+        class="relative z-20 px-6 md:pl-16 max-w-xl lg:max-w-2xl space-y-4 pt-12 mb-16 md:mb-0 flex flex-col items-center text-center md:items-start md:text-left"
+      >
+        <span
+          class="bg-red-600 text-white text-xs font-bold px-2 py-0.5 rounded tracking-widest uppercase"
+          >TRENDING IN AI</span
+        >
+        <h1
+          class="text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight drop-shadow-md text-gray-900 dark:text-white"
+        >
+          <span class="text-red-600"> GRATIS</span> Lessen voor, AI, Photoshop,
+          3ds Max & Windows 11
+        </h1>
+        <h2
+          class="text-sm md:text-base text-gray-700 dark:text-gray-300 drop-shadow-sm line-clamp-3"
+        >
+          Hier krijg je de nieuwste tips en tricks voor AI, Photoshop, 3ds Max
+          en Windows 11. Van handige lessen tot diepgaande uitleg over de
+          nieuwste functies. Blijf op de hoogte en verbeter je vaardigheden!
+          gratis lessen.
+        </h2>
+        <div
+          class="flex flex-col md:flex-row space-y-3 md:space-y-0 md:space-x-3 pt-2 pb-4 w-full max-w-md"
+        >
+          <a
+            href="/about"
+            class="w-full md:flex-1 bg-gray-300/60 dark:bg-gray-500/60 text-gray-900 dark:text-white font-bold py-1.5 px-4 text-sm rounded flex items-center justify-center space-x-2 hover:bg-gray-400/40 dark:hover:bg-gray-500/40 transition backdrop-blur-md no-underline"
+            ><span>ℹ️ Meer Info over lessen</span></a
+          ><a
+            href="/suggesties"
+            class="w-full md:flex-1 bg-red-600 text-white font-bold py-1.5 px-4 text-sm rounded flex items-center justify-center space-x-2 hover:bg-red-700 transition no-underline"
+            ><span>Suggesties 👍</span></a
+          >
+        </div>
+      </div>
+    </header>
+    <main
+      class="relative z-30 -mt-12 md:-mt-20 lg:-mt-32 pb-24 px-6 md:px-16 space-y-12 transition-colors duration-300"
+    >
+      <section id="ai" class="space-y-2 scroll-mt-24">
+        <h2
+          class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group"
+        >
+          Artificial Intelligence<span
+            class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1"
+            >Explore All &gt;</span
+          >
+        </h2>
+        <div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth">
+          <a
+            href="/video/1"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/_NgOujRLIIg/hqdefault.jpg"
+                alt="AI van foto tot ai video, gratis"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >14:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  AI van foto tot ai video, gratis
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>12K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="AI van foto tot ai video, gratis"
+                data-video-faq="De beschrijving van promts en het aanmaken van video klips van 5seconden, en dan samenvoegen tot een hele video van 1 min of langer"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/2"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/JTh6f-0Esto/hqdefault.jpg"
+                alt="GEEN tutorial dit is een ai generatie"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >22:05</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  GEEN tutorial dit is een ai generatie
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>45K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="GEEN tutorial dit is een ai generatie"
+                data-video-faq="Dit was mijn vorige intro van mijn website."
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/3"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/QlzZokiwohw/hqdefault.jpg"
+                alt="Ook ai gegenereerd ook GEEN tutorial"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >18:12</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Ook ai gegenereerd ook GEEN tutorial
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>8.9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Ook ai gegenereerd ook GEEN tutorial"
+                data-video-faq="Dit is mijn dochter waar ik in comfyui een muziek video heb gemaakt."
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/4"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/QN8suCDazXQ/hqdefault.jpg"
+                alt="AI voor beginners"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >18:12</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  AI voor beginners
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>8.9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="AI voor beginners"
+                data-video-faq="Ai gegenereerd via promthero in chatgpt."
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/5"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/CCkKRoCJ0T8/hqdefault.jpg"
+                alt="Binnenkort nieuwe video's"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >18:12</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Binnenkort nieuwe video&#39;s
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>8.9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Binnenkort nieuwe video's"
+                data-video-faq="Hier komt de nieuwe content van ai tutorials of lessen'."
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/6"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/CCkKRoCJ0T8/hqdefault.jpg"
+                alt="Binnenkort nieuwe video's"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >18:12</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Binnenkort nieuwe video&#39;s
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>8.9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Binnenkort nieuwe video's"
+                data-video-faq="Hier komt de nieuwe content van ai tutorials of lessen'."
+              >
+                FAQ
+              </button>
+            </div></a
+          >
+        </div>
+        <div
+          class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 opacity-60"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 19.5 8.25 12l7.5-7.5"
+            ></path></svg
+          ><span
+            class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40"
+            >Swipe</span
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 text-red-600 opacity-60 animate-pulse"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8.25 4.5 7.5 7.5-7.5 7.5"
+            ></path>
+          </svg>
+        </div>
+      </section>
+      <section id="photoshop" class="space-y-2 scroll-mt-24">
+        <h2
+          class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group"
+        >
+          Photoshop<span
+            class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1"
+            >Explore All &gt;</span
+          >
+        </h2>
+        <div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth">
+          <a
+            href="/video/7"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/NqP5KoFgAFA/hqdefault.jpg"
+                alt="Photoshop Glas effect poster design"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >08:45</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Photoshop Glas effect poster design
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>23K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Photoshop Glas effect poster design"
+                data-video-faq="Ik vind het persoonlijk een mooi poster ontwerp, we gaan werken met blur lijn ontwerpen, De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/8"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/kiR8KbrOiHk/hqdefault.jpg"
+                alt="Kleutoon verzadiging, volledige uitleg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >15:30</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Kleutoon verzadiging, volledige uitleg
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>10K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Kleutoon verzadiging, volledige uitleg"
+                data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/9"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/_TlzZnz6SuQ/hqdefault.jpg"
+                alt="Gevorderde Lessen"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >15:30</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Gevorderde Lessen
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>14K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Gevorderde Lessen"
+                data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/10"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/dWUyvIB3DgM/hqdefault.jpg"
+                alt="Miniatuur Ontwerp"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >15:30</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Miniatuur Ontwerp
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>4K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Miniatuur Ontwerp"
+                data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/11"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/BXg9l_Bl61U/hqdefault.jpg"
+                alt="Vis in Appelsien"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >15:30</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Vis in Appelsien
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Vis in Appelsien"
+                data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, klik op de video in youtube afspelen daar zijn de toepasselijke files te downloaden"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/12"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/EcRV-P187CQ/hqdefault.jpg"
+                alt="Mooi Poster design met mooie text"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >15:30</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Mooi Poster design met mooie text
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>11K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Mooi Poster design met mooie text"
+                data-video-faq="De oefenfoto van het model kun je gratis downloaden via de link in de beschrijving, en zijn te vinden via het youtube link"
+              >
+                FAQ
+              </button>
+            </div></a
+          >
+        </div>
+        <div
+          class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 opacity-60"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 19.5 8.25 12l7.5-7.5"
+            ></path></svg
+          ><span
+            class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40"
+            >Swipe</span
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 text-red-600 opacity-60 animate-pulse"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8.25 4.5 7.5 7.5-7.5 7.5"
+            ></path>
+          </svg>
+        </div>
+      </section>
+      <section id="3dsmax" class="space-y-2 scroll-mt-24">
+        <h2
+          class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group"
+        >
+          3ds Max<span
+            class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1"
+            >Explore All &gt;</span
+          >
+        </h2>
+        <div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth">
+          <a
+            href="/video/13"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/IifAhH5bsp4/hqdefault.jpg"
+                alt="3ds Max Architecturale Moduleren"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >29:15</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  3ds Max Architecturale Moduleren
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>5.6K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="3ds Max Architecturale Moduleren"
+                data-video-faq="De gebruikte  bestanden zitten in het zip-pakket bij de youtube video"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/14"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/ITwyGTegfeo/hqdefault.jpg"
+                alt="3ds Max zeer mooie badkamer"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >29:15</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  3ds Max zeer mooie badkamer
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>5K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="3ds Max zeer mooie badkamer"
+                data-video-faq="De gebruikte bestanden vind je via de youtube video op de youtube page"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/15"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/2x31vJA5-_4/hqdefault.jpg"
+                alt="keuken moduleren in verschillende kleuren"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >29:15</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  keuken moduleren in verschillende kleuren
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>16K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="keuken moduleren in verschillende kleuren"
+                data-video-faq="De gebruikte bestanden zitten op de youtube page"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/16"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/UTqEPWd--HA/hqdefault.jpg"
+                alt="3ds Max IKEA spotjes"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >29:15</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  3ds Max IKEA spotjes
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>50K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="3ds Max IKEA spotjes"
+                data-video-faq="Volledig van A tot Z uitleg construeren van spotjes."
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/17"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/pD5jkUV4XCc/hqdefault.jpg"
+                alt="3ds kastjes ontwerpen"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >29:15</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  3ds kastjes ontwerpen
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="3ds kastjes ontwerpen"
+                data-video-faq="Zeer uitgebreide lessen"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/18"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/kPWKZ9xc5cs/hqdefault.jpg"
+                alt="Multimap toepassen op Objecten"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >29:15</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Multimap toepassen op Objecten
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>2K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Multimap toepassen op Objecten"
+                data-video-faq="Top Resultaat met deze oplossing in 3ds max."
+              >
+                FAQ
+              </button>
+            </div></a
+          >
+        </div>
+        <div
+          class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 opacity-60"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 19.5 8.25 12l7.5-7.5"
+            ></path></svg
+          ><span
+            class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40"
+            >Swipe</span
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 text-red-600 opacity-60 animate-pulse"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8.25 4.5 7.5 7.5-7.5 7.5"
+            ></path>
+          </svg>
+        </div>
+      </section>
+      <section id="windows11" class="space-y-2 scroll-mt-24">
+        <h2
+          class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-800 dark:text-gray-200 hover:text-black dark:hover:text-white transition-colors duration-200 inline-flex items-center cursor-pointer group"
+        >
+          Windows 11<span
+            class="text-red-500 text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300 ml-1"
+            >Explore All &gt;</span
+          >
+        </h2>
+        <div class="flex space-x-4 overflow-x-scroll py-4 scroll-smooth">
+          <a
+            href="/video/19"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/7K5eAOC5JoY/hqdefault.jpg"
+                alt="Kinder Account zonder Micrsoft"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >11:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Kinder Account zonder Micrsoft
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>92K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Kinder Account zonder Micrsoft"
+                data-video-faq="Je kunt een account aanmaken zonder een Microsoft-account!"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/20"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/ncUXVcK-enA/hqdefault.jpg"
+                alt="gratis office van Micrsoft"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >11:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  gratis office van Micrsoft
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>42K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="gratis office van Micrsoft"
+                data-video-faq="Niet meer betalen voor office, gratis download!"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/21"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/yBk9tpMdUic/hqdefault.jpg"
+                alt="Popups verwijderen van pc"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >11:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Popups verwijderen van pc
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>9K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Popups verwijderen van pc"
+                data-video-faq="in de instellingen van windows popups verwijderen op een invoudige manier!"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/22"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/-guvBvftLTI/hqdefault.jpg"
+                alt="Internet versnellen in windows 11"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >11:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Internet versnellen in windows 11
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>2K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Internet versnellen in windows 11"
+                data-video-faq="in de instellingen van windows internet versnellen!"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/23"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/UXBn80IEvpw/hqdefault.jpg"
+                alt="Alle software updaten in een keer"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >11:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Alle software updaten in een keer
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>22K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Alle software updaten in een keer"
+                data-video-faq="via terminal de software updaten!"
+              >
+                FAQ
+              </button>
+            </div></a
+          ><a
+            href="/video/24"
+            class="flex-none w-50 sm:w-60 md:w-70 group cursor-pointer relative rounded-md overflow-hidden transform transition duration-300 ease-out hover:scale-105 hover:z-40 shadow-lg flex flex-col bg-white dark:bg-[#181818] text-gray-900 dark:text-white border border-zinc-200 dark:border-transparent"
+            ><div class="relative aspect-video w-full bg-black overflow-hidden">
+              <img
+                src="https://img.youtube.com/vi/nAocGtFA6cs/hqdefault.jpg"
+                alt="Achtergrond Apps Uitschakelen"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+              >
+                <div class="p-3 bg-white/20 rounded-full backdrop-blur-sm">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-8 h-8 text-white"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 20.091c-1.25.687-2.779-.217-2.779-1.643V5.653Z"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <span
+                class="absolute bottom-2 right-2 bg-black/80 text-white text-[10px] px-1.5 py-0.5 rounded font-mono tracking-wider"
+                >11:20</span
+              >
+            </div>
+            <div
+              class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col grow justify-between gap-3"
+            >
+              <div>
+                <h3
+                  class="text-sm font-medium line-clamp-1 group-hover:text-red-500 transition"
+                >
+                  Achtergrond Apps Uitschakelen
+                </h3>
+                <div
+                  class="flex items-center space-x-2 mt-1 text-[11px] text-gray-500 dark:text-gray-400 font-semibold"
+                >
+                  <span class="text-green-500">New</span><span>55K views</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="faq-button w-full bg-zinc-100 dark:bg-zinc-800 hover:bg-red-600 dark:hover:bg-red-600 text-gray-700 dark:text-gray-200 hover:text-white dark:hover:text-white text-xs font-semibold py-1.5 px-3 rounded transition-colors duration-200 flex items-center justify-center gap-1 border border-zinc-300 dark:border-zinc-700/50"
+                data-video-title="Achtergrond Apps Uitschakelen"
+                data-video-faq="via instellingen van windows 11 achtergrond apps uitschakelen voor een snellere computer!"
+              >
+                FAQ
+              </button>
+            </div></a
+          >
+        </div>
+        <div
+          class="flex justify-center items-center gap-4 pt-2 pb-4 text-zinc-400 dark:text-zinc-500 sm:hidden"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 opacity-60"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 19.5 8.25 12l7.5-7.5"
+            ></path></svg
+          ><span
+            class="text-[11px] text-red-600 font-medium tracking-wider uppercase opacity-40"
+            >Swipe</span
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2.5"
+            stroke="currentColor"
+            class="w-5 h-5 text-red-600 opacity-60 animate-pulse"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8.25 4.5 7.5 7.5-7.5 7.5"
+            ></path>
+          </svg>
+        </div>
+      </section>
+      <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
+        <a
+          href="#"
+          onclick="
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return false;
+          "
+          class="group flex flex-col items-center justify-center gap-2 text-gray-500 dark:text-gray-400 hover:text-red-500 transition-colors duration-300"
+          ><div
+            class="p-3 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-full group-hover:border-red-600/50 group-hover:bg-zinc-100 dark:group-hover:bg-zinc-800 transition-all duration-300 group-hover:-translate-y-1 shadow-lg"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2.5"
+              stroke="currentColor"
+              class="w-5 h-5"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"
+              ></path>
+            </svg>
+          </div>
+          <span
+            class="text-xs font-bold tracking-widest uppercase opacity-60 group-hover:opacity-100 transition-opacity"
+            >Naar Boven</span
+          ></a
+        >
+      </div>
+      <footer
+        class="w-full py-6 mt-12 border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-950/20 text-center"
+      >
+        <p class="text-xs text-zinc-500 tracking-wide">
+          &copy; 2026 Copyright by
+          <a
+            href="https://tips-tricks.be"
+            class="hover:text-red-500 transition-colors duration-200"
+            >tips-tricks.be</a
+          >. Alle rechten voorbehouden.
+        </p>
+      </footer>
+    </main>
+    <div
+      id="faq-modal"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+    >
+      <div
+        class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-gray-900 dark:text-white rounded-xl max-w-md w-full p-6 shadow-2xl transform scale-95 transition-transform duration-300"
+        id="modal-box"
+      >
+        <div
+          class="flex items-start justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3"
+        >
+          <h3 class="text-lg font-bold text-red-500" id="modal-title">FAQ</h3>
+          <button
+            type="button"
+            id="close-modal"
+            class="text-zinc-400 hover:text-gray-600 dark:hover:text-white transition text-xl font-bold"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="mt-4">
+          <p
+            class="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed whitespace-pre-line"
+            id="modal-body"
+          >
+            Hier komt de tekst...
+          </p>
+        </div>
+        <div class="mt-6 flex justify-end">
+          <button
+            type="button"
+            id="close-modal-btn"
+            class="bg-red-600 hover:bg-red-700 text-white text-xs font-bold py-2 px-4 rounded transition-colors"
+          >
+            Sluiten
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+<script type="module">
+  document.addEventListener(`DOMContentLoaded`, () => {
+    let e = document.getElementById(`hero-slider`);
+    if (e) {
+      let t = e.querySelectorAll(`img`),
+        n = 0;
+      function r() {
+        t.length <= 1 ||
+          (t[n].classList.remove(`opacity-100`),
+          t[n].classList.add(`opacity-0`),
+          (n = (n + 1) % t.length),
+          t[n].classList.remove(`opacity-0`),
+          t[n].classList.add(`opacity-100`));
+      }
+      setInterval(r, 5e3);
+    }
+    let t = document.getElementById(`faq-modal`),
+      n = document.getElementById(`modal-box`),
+      r = document.getElementById(`modal-title`),
+      i = document.getElementById(`modal-body`),
+      a = document.querySelectorAll(`#close-modal, #close-modal-btn`);
+    (document.querySelectorAll(`.faq-button`).forEach((e) => {
+      e.addEventListener(`click`, (a) => {
+        (a.preventDefault(), a.stopPropagation());
+        let o = e.getAttribute(`data-video-title`),
+          s = e.getAttribute(`data-video-faq`),
+          c = r,
+          l = i;
+        c &&
+          l &&
+          t &&
+          n &&
+          ((c.innerText = `FAQ: ${o}`),
+          (l.innerText =
+            s || `Voor deze video zijn geen extra projectbestanden vereist.`),
+          t.classList.remove(`opacity-0`, `pointer-events-none`),
+          n.classList.remove(`scale-95`),
+          n.classList.add(`scale-100`));
+      });
+    }),
+      a.forEach((e) => {
+        e.addEventListener(`click`, () => {
+          t &&
+            n &&
+            (t.classList.add(`opacity-0`, `pointer-events-none`),
+            n.classList.remove(`scale-100`),
+            n.classList.add(`scale-95`));
+        });
+      }),
+      t &&
+        t.addEventListener(`click`, (e) => {
+          e.target === t &&
+            n &&
+            (t.classList.add(`opacity-0`, `pointer-events-none`),
+            n.classList.remove(`scale-100`),
+            n.classList.add(`scale-95`));
+        }));
+  });
+</script>
